@@ -1,0 +1,61 @@
+header{
+    background-color: blue;
+    text-decoration: none;
+    width: 100%;
+    
+}
+
+.logo{
+    width: 200px;
+    height: auto;
+}
+
+.principalxx{
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+    display: flex;
+    justify-content: space-between;
+    }
+
+main{
+    
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    
+    gap: 20px;
+}
+.accidentespaginaprincipal{
+    width: 100%;
+    height: auto;
+    background-color: rgb(58, 125, 250);
+}
+
+#divsprincipales{
+    padding: 20px;
+    border-radius: 20px;
+    background-color: azure;
+}
+
+body{
+    background-color: rgb(58, 125, 250); ;
+}
+.principalxx{
+    transform: translate(0px,0px);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+     
+}
+
+.headerexe{
+    box-sizing: border-box;
+}
+.mainn{
+    background-color: beige;
+   
+}
+
+.herox{
+   filter: brightness(150%);
+  
+}

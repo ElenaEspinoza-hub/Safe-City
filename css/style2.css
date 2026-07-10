@@ -1,0 +1,82 @@
+
+
+.principal{
+    
+    position: absolute;
+    top: 0;
+    left:0;
+    right: 0;
+    bottom: 78%;
+
+    background: linear-gradient(to top,white,rgb(165, 158, 236),rgb(116, 116, 221),rgb(68, 68, 210),rgb(3, 27, 215));
+    
+    
+    
+    
+}
+
+#titulo-secundario{
+    position: absolute;
+    top:0;
+    right: 45%;
+    color:white;
+    font-size: 50px;
+}
+
+ input{
+
+         display: flex;
+    padding: 20px;
+    width: 88%;
+    
+  border-radius: 15px;
+    background-color: white;
+ }
+
+ 
+.contenedor{
+ 
+display: flex;
+flex-direction: column;
+ 
+background-color: aliceblue;
+ 
+width: 350px;   /* controla el tamaño del cuadro */
+margin: auto;   /* lo centra */
+ 
+padding: 30px;
+ 
+border-radius: 20px;
+ 
+box-shadow: 10px 10px 10px rgba(0,0,0,0.2);
+ 
+font-size: 18px;
+ 
+margin-top: 8%;
+ 
+}
+    
+
+
+.oculto{
+  display: none;  
+
+       }
+
+
+    
+  img{
+    margin-top: 0px;
+    margin-left:30%;
+    position: absolute;
+    height: 200px;
+    width: auto;
+  }
+
+
+
+  .botonete{
+   
+
+    
+  }
